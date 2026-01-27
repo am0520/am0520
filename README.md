@@ -32,13 +32,14 @@
 
 ---
 
-## 📊 GitHub Activity
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=am0520)
+## 📊 GitHub Overview
+![Followers](https://img.shields.io/github/followers/am0520?style=for-the-badge)
+![Public Repos](https://img.shields.io/badge/Public%20Repos-Dynamic-blue?style=for-the-badge)
 
 ---
 
 ## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Mohamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/am0520)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Mahmoud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/am0520)
 
 ---
 
