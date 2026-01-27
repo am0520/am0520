@@ -1,33 +1,46 @@
-<h1 align="center">Hi 👋, I'm Ahmed</h1>
-<h3 align="center">A passionate Android developer and Computer Science master's graduate in the UK</h3>
+# Hi 👋, I'm Ahmed
 
-<br>
+### Android Developer | Kotlin | Clean Architecture | Jetpack  
+📍 UK • MSc Computer Science • Open to Android roles
 
-- 🔭 I’m currently working on an app through which I can apply most of the topics I learnt and use the best recommended tools
-- 🌱 I’m currently learning new topics in Kotlin and Android
-- 👯 I’m looking to collaborate on innovative applications
+---
 
-<br>
+## 👨‍💻 About Me
+- 🔭 Building a **modular Android application** using **Kotlin**, **MVVM**, and **Clean Architecture**
+- 🧠 Applying **best practices**: separation of concerns, dependency injection, and testability
+- 🌱 Deepening knowledge in **Jetpack Compose**, **Coroutines**, and **Flow**
+- 👯 Open to collaborating on **production-quality Android projects**
 
-<h3 align="left">🌐 Connect with me</h3>
-<p align="left">
-<a href="https://linkedin.com/in/am0520" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Connect with me" height="30" width="40" /></a>
-</p>
+---
 
-<br>
+## 🧠 Tech Stack Highlights
+- **Language**: Kotlin (Coroutines, Flow)
+- **Android**: Jetpack Compose, ViewModel, LiveData, Room, Navigation
+- **Architecture**: MVVM, Clean Architecture, multi-module setup
+- **Networking**: Retrofit, REST APIs
+- **Dependency Injection**: Hilt
+- **Testing**: JUnit, Mockito
 
-<h3 align="left">💻 Languages and Tools</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> </p>
+---
 
-<br>
+## 📌 Featured Projects
+- **Android Learning App**  
+  Modular Android app focused on **Clean Architecture**, **offline-first design**, and **scalable structure**  
+  _Kotlin • MVVM • Room • Retrofit • Hilt_
 
-<h3 align="left">🏆 GitHub Trophies</h3>
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=am0520" alt="GitHub Trophies" />
-</p>
+> _More projects coming as the app evolves._
 
-<br>
+---
 
-<h3 align="left">✍️ Random Dev Quote</h3>
+## 📊 GitHub Activity
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=am0520)
 
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=light)
+---
+
+## 🌐 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Mohamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/am0520)
+
+---
+
+## ✍️ Random Dev Quote
+![Quote](https://quotes-github-readme.vercel.app/api?type=vertical&theme=light)
