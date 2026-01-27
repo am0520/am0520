@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Ahmed Mahmoud</h1>
-<h3 align="center">A passionate Android developer and a master's graduate in the UK</h3>
+<h1 align="center">Hi 👋, I'm Ahmed</h1>
+<h3 align="center">A passionate Android developer and Computer Science master's graduate in the UK</h3>
 
 <br>
 
@@ -22,7 +22,7 @@
 <br>
 
 <h3 align="left">🏆 GitHub Trophies</h3>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=am0520" alt="am0520" /></a> </p>
+[![trophy](https://github-profile-trophy.vercel.app/?username=am0520)](https://github.com/am0520/github-profile-trophy)
 
 <br>
 
