@@ -11,7 +11,7 @@
 
 <h3 align="left">🌐 Connect with me</h3>
 <p align="left">
-<a href="https://linkedin.com/in/amostafadev1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amostafadev1" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/am0520" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="am0520" height="30" width="40" /></a>
 </p>
 
 <br>
@@ -22,7 +22,7 @@
 <br>
 
 <h3 align="left">🏆 GitHub Trophies</h3>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmedm-g" alt="ahmedm-g" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=am0520" alt="am0520" /></a> </p>
 
 <br>
 
