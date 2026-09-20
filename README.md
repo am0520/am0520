@@ -12,31 +12,6 @@
 
 ---
 
-## 🧩 Tech Stack
-
-### Jetpack & AndroidX
-- Room
-- DataStore
-- WorkManager
-- Navigation Component and Navigation 3
-
-### REST APIs
-- Ktor
-- Retrofit
-- JSON serialization using Kotlin Serialization
-
-### Dependency Injection with Hilt
-
-### Testing
-- Unit testing
-- Mocking with MockK
-- Behavior UI testing
-- Compose Preview Screenshot Testing
-
-### Version Control with Git and GitHub
-
----
-
 ## 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Mahmoud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amahmouddm)
 
