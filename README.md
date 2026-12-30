@@ -1,23 +1,29 @@
-# Hi 👋 I'm Ahmed
+# Hi, I'm Ahmed Mahmoud 👋
 
-### Android Developer • Kotlin • Jetpack Compose
-📍 UK • MSc Computer Science • Open to Android Development roles
+**Android Developer · Kotlin · Jetpack Compose**
 
----
+Based in the UK · MSc Computer Science · Open to Android development roles
 
-## 🚀 About Me
-- ⚙️ I’m currently working on practice Android projects where I can apply topics I learn and use recommended tools
-- 🛰️ I’m looking to gain experience in working with teams and working with advanced and professional tools
-- 🌱 One of my goals is to build scalable and maintainable apps and tools that help solve problems
+I’m developing my skills by building Android apps, with a focus on maintainable architecture, practical testing and thoughtful user experiences.
 
----
+## Featured project
 
-## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Mahmoud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amahmouddm)
+### [Scene](https://github.com/am0520/scene-android)
 
----
+An Android movie discovery app built with Kotlin and Jetpack Compose. Work in progress.
 
-## 📖 Currently Exploring
-- Scalable multi-module Android apps
-- Working with the domain layer
-- GitHub Actions
+- Discover trending, now-playing and top-rated movies with TMDB.
+- Adaptive Material 3 UI, modular architecture, Hilt and Ktor.
+- Unit, feature and screenshot tests using JUnit, Robolectric and Roborazzi.
+
+[View the project and screenshots](https://github.com/am0520/scene-android)
+
+## Currently exploring
+
+- Scalable multi-module Android development
+- Automated testing and GitHub Actions
+- Architecture and maintainability
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/amahmouddm)
