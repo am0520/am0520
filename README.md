@@ -26,4 +26,4 @@ An Android movie discovery app built with Kotlin and Jetpack Compose. Work in pr
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/amahmouddm)
+[Portfolio](https://am0520.github.io/) · [LinkedIn](https://linkedin.com/in/amahmouddm)
